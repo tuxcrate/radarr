@@ -16,7 +16,7 @@ tracks:
     upstream:
       datasource: github-releases
       depName: Radarr/Radarr
-      version: "7.1.1.11035"
+      version: "7.2.0.11156"
     prerelease: true
     tags:
       - "${version}-prerelease"
